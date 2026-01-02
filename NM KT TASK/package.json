@@ -1,0 +1,14 @@
+{
+  "name": "library-management-app",
+  "version": "1.0.0",
+  "description": "Library Management System",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "J. Maruthipraveen",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

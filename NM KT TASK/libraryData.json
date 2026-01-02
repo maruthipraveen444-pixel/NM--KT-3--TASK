@@ -1,0 +1,162 @@
+[
+  {
+    "title": "Introduction to Algorithms",
+    "author": "Thomas H. Cormen",
+    "isbn": "9780262033848",
+    "category": "Computer Science",
+    "available": true
+  },
+  {
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "isbn": "9780132350884",
+    "category": "Software Engineering",
+    "available": false
+  },
+  {
+    "title": "Database System Concepts",
+    "author": "Abraham Silberschatz",
+    "isbn": "9780073523323",
+    "category": "Database",
+    "available": true
+  },
+  {
+    "title": "Operating System Concepts",
+    "author": "Abraham Silberschatz",
+    "isbn": "9781118063330",
+    "category": "Operating Systems",
+    "available": true
+  },
+  {
+    "title": "Computer Networks",
+    "author": "Andrew S. Tanenbaum",
+    "isbn": "9780132126953",
+    "category": "Networking",
+    "available": false
+  },
+  {
+    "title": "Java: The Complete Reference",
+    "author": "Herbert Schildt",
+    "isbn": "9781260440232",
+    "category": "Programming",
+    "available": true
+  },
+  {
+    "title": "Python Crash Course",
+    "author": "Eric Matthes",
+    "isbn": "9781593279288",
+    "category": "Programming",
+    "available": true
+  },
+  {
+    "title": "Artificial Intelligence: A Modern Approach",
+    "author": "Stuart Russell",
+    "isbn": "9780134610993",
+    "category": "Artificial Intelligence",
+    "available": false
+  },
+  {
+    "title": "Digital Logic and Computer Design",
+    "author": "M. Morris Mano",
+    "isbn": "9780132145107",
+    "category": "Electronics",
+    "available": true
+  },
+  {
+    "title": "Data Structures and Algorithms in Java",
+    "author": "Robert Lafore",
+    "isbn": "9780672324536",
+    "category": "Computer Science",
+    "available": true
+  },
+  {
+    "title": "Computer Organization and Design",
+    "author": "David A. Patterson",
+    "isbn": "9780124077263",
+    "category": "Computer Architecture",
+    "available": true
+  },
+  {
+    "title": "Discrete Mathematics and Its Applications",
+    "author": "Kenneth Rosen",
+    "isbn": "9780073383095",
+    "category": "Mathematics",
+    "available": false
+  },
+  {
+    "title": "The C Programming Language",
+    "author": "Brian W. Kernighan",
+    "isbn": "9780131103627",
+    "category": "Programming",
+    "available": true
+  },
+  {
+    "title": "Introduction to Machine Learning",
+    "author": "Ethem Alpaydin",
+    "isbn": "9780262028189",
+    "category": "Machine Learning",
+    "available": true
+  },
+  {
+    "title": "Pattern Recognition and Machine Learning",
+    "author": "Christopher M. Bishop",
+    "isbn": "9780387310732",
+    "category": "Machine Learning",
+    "available": false
+  },
+  {
+    "title": "Computer Graphics: Principles and Practice",
+    "author": "John F. Hughes",
+    "isbn": "9780321399526",
+    "category": "Computer Graphics",
+    "available": true
+  },
+  {
+    "title": "Cryptography and Network Security",
+    "author": "William Stallings",
+    "isbn": "9780134444284",
+    "category": "Security",
+    "available": true
+  },
+  {
+    "title": "Modern Operating Systems",
+    "author": "Andrew S. Tanenbaum",
+    "isbn": "9780133591620",
+    "category": "Operating Systems",
+    "available": false
+  },
+  {
+    "title": "Software Engineering",
+    "author": "Ian Sommerville",
+    "isbn": "9780133943030",
+    "category": "Software Engineering",
+    "available": true
+  },
+  {
+    "title": "Introduction to the Theory of Computation",
+    "author": "Michael Sipser",
+    "isbn": "9781133187790",
+    "category": "Theory of Computation",
+    "available": true
+  },
+  {
+    "title": "Test Book",
+    "author": "Test",
+    "isbn": "123",
+    "category": "Test",
+    "available": true,
+    "id": 1767347510089
+  },
+  {
+    "id": 1767348140552
+  },
+  {
+    "id": 1767348147486
+  },
+  {
+    "id": 1767348396712
+  },
+  {
+    "id": 1767348479588
+  }
+]

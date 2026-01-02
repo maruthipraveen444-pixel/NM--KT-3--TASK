@@ -1,0 +1,13 @@
+{
+  "appName": "Library Management System",
+  "version": "1.0.0",
+  "description": "An application to manage library book records",
+  "developer": "J. Maruthipraveen",
+  "features": [
+    "Add Book",
+    "View Books",
+    "Update Book",
+    "Delete Book",
+    "Search Book"
+  ]
+}
